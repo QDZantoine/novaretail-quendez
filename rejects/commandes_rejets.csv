@@ -1,0 +1,11 @@
+source,source_ligne,motif,detail,ligne_id,date,produit_id,quantite,prix_unitaire_ht
+commandes.csv,8,QUANTITE_NON_POSITIVE,quantité -1 (strictement positive attendue),L041,2026-11-21,P002,-1,29.90
+commandes.csv,10,DOUBLON,ligne_id déjà retenu en ligne 6,L005,2026-11-26,P009,4,12.00
+commandes.csv,14,QUANTITE_NON_POSITIVE,quantité -3 (strictement positive attendue),L042,2026-11-24,P007,-3,18.00
+commandes.csv,20,PRODUIT_INCONNU,"""P011"" absent du référentiel produits",L043,2026-11-22,P011,2,14.00
+commandes.csv,25,PRODUIT_INCONNU,"""P099"" absent du référentiel produits",L044,2026-11-25,P099,1,22.00
+commandes.csv,27,DOUBLON,ligne_id déjà retenu en ligne 23,L018,2026-11-23,P006,4,34.90
+commandes.csv,31,DATE_INVALIDE,"date inexistante ""2026-02-30""",L045,2026-02-30,P001,2,15.00
+commandes.csv,35,DATE_INVALIDE,"date inexistante ""2026-13-05""",L046,2026-13-05,P004,1,19.90
+commandes.csv,40,PRIX_MANQUANT,prix_unitaire_ht vide,L047,2026-11-23,P009,3,
+commandes.csv,44,PRIX_MANQUANT,prix_unitaire_ht vide,L048,2026-11-26,P010,2,

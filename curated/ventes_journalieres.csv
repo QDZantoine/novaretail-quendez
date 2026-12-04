@@ -1,0 +1,30 @@
+date,produit_id,nom_produit,categorie,quantite_totale,chiffre_affaires_ht
+2026-11-20,P005,Short de running,Textile,4,98.00
+2026-11-20,P008,Boisson isotonique (pack de 6),Nutrition,4,39.60
+2026-11-21,P006,Sac de sport 40 L,Accessoires,4,139.60
+2026-11-21,P007,Barre protéinée (lot de 12),Nutrition,3,54.00
+2026-11-21,P008,Boisson isotonique (pack de 6),Nutrition,1,9.90
+2026-11-21,P010,Chaussettes techniques,Textile,2,17.00
+2026-11-22,P002,Tapis de yoga,Equipements,6,179.40
+2026-11-22,P005,Short de running,Textile,7,171.50
+2026-11-22,P008,Boisson isotonique (pack de 6),Nutrition,2,19.80
+2026-11-22,P009,Corde à sauter,Equipements,5,60.00
+2026-11-23,P002,Tapis de yoga,Equipements,5,149.50
+2026-11-23,P006,Sac de sport 40 L,Accessoires,4,139.60
+2026-11-23,P007,Barre protéinée (lot de 12),Nutrition,2,36.00
+2026-11-23,P008,Boisson isotonique (pack de 6),Nutrition,5,49.50
+2026-11-23,P009,Corde à sauter,Equipements,6,72.00
+2026-11-23,P010,Chaussettes techniques,Textile,7,59.50
+2026-11-24,P001,Gourde isotherme 750 ml,Accessoires,1,15.00
+2026-11-24,P002,Tapis de yoga,Equipements,5,149.50
+2026-11-24,P004,T-shirt respirant,Textile,5,99.50
+2026-11-24,P007,Barre protéinée (lot de 12),Nutrition,5,90.00
+2026-11-25,P001,Gourde isotherme 750 ml,Accessoires,5,75.00
+2026-11-25,P002,Tapis de yoga,Equipements,8,239.20
+2026-11-25,P003,Haltères 2 x 5 kg,Equipements,10,390.00
+2026-11-25,P007,Barre protéinée (lot de 12),Nutrition,8,144.00
+2026-11-25,P008,Boisson isotonique (pack de 6),Nutrition,4,39.60
+2026-11-25,P009,Corde à sauter,Equipements,1,12.00
+2026-11-26,P005,Short de running,Textile,4,98.00
+2026-11-26,P008,Boisson isotonique (pack de 6),Nutrition,9,89.10
+2026-11-26,P009,Corde à sauter,Equipements,10,120.00

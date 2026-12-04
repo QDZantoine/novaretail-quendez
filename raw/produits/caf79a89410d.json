@@ -1,0 +1,42 @@
+[
+  {
+    "produit_id": "P001",
+    "nom_produit": "Gourde isotherme 750 ml"
+  },
+  {
+    "produit_id": "P002",
+    "nom_produit": "Tapis de yoga"
+  },
+  {
+    "produit_id": "P003",
+    "nom_produit": "Haltères 2 x 5 kg"
+  },
+  {
+    "produit_id": "P004",
+    "nom_produit": "T-shirt respirant"
+  },
+  {
+    "produit_id": "P005",
+    "nom_produit": "Short de running"
+  },
+  {
+    "produit_id": "P006",
+    "nom_produit": "Sac de sport 40 L"
+  },
+  {
+    "produit_id": "P007",
+    "nom_produit": "Barre protéinée (lot de 12)"
+  },
+  {
+    "produit_id": "P008",
+    "nom_produit": "Boisson isotonique (pack de 6)"
+  },
+  {
+    "produit_id": "P009",
+    "nom_produit": "Corde à sauter"
+  },
+  {
+    "produit_id": "P010",
+    "nom_produit": "Chaussettes techniques"
+  }
+]

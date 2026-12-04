@@ -1,0 +1,42 @@
+[
+  {
+    "produit_id": "P001",
+    "categorie": "Accessoires"
+  },
+  {
+    "produit_id": "P002",
+    "categorie": "Equipements"
+  },
+  {
+    "produit_id": "P003",
+    "categorie": "Equipements"
+  },
+  {
+    "produit_id": "P004",
+    "categorie": "Textile"
+  },
+  {
+    "produit_id": "P005",
+    "categorie": "Textile"
+  },
+  {
+    "produit_id": "P006",
+    "categorie": "Accessoires"
+  },
+  {
+    "produit_id": "P007",
+    "categorie": "Nutrition"
+  },
+  {
+    "produit_id": "P008",
+    "categorie": "Nutrition"
+  },
+  {
+    "produit_id": "P009",
+    "categorie": "Equipements"
+  },
+  {
+    "produit_id": "P010",
+    "categorie": "Textile"
+  }
+]
